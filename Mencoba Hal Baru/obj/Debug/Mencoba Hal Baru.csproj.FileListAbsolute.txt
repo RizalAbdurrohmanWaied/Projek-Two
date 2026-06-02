@@ -1,0 +1,14 @@
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\bin\Debug\Mencoba Hal Baru.exe.config
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\bin\Debug\Mencoba Hal Baru.exe
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\bin\Debug\Mencoba Hal Baru.pdb
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba Hal Baru.csproj.AssemblyReference.cache
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba_Hal_Baru.Form1.resources
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba_Hal_Baru.Form2.resources
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba_Hal_Baru.Properties.Resources.resources
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba Hal Baru.csproj.GenerateResource.cache
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba Hal Baru.csproj.CoreCompileInputs.cache
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba Hal Baru.exe
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba Hal Baru.pdb
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba_Hal_Baru.Form3.resources
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba_Hal_Baru.Form4.resources
+C:\Sekolah\rizal\Mencoba Hal Baru\Mencoba Hal Baru\obj\Debug\Mencoba_Hal_Baru.Form5.resources

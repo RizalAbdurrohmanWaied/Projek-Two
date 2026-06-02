@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|c:\\sekolah\\rizal\\mencoba hal baru\\mencoba hal baru\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|C:\\Sekolah\\rizal\\Mencoba Hal Baru\\mencoba hal baru\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0DCC2F-9308-4124-BF9A-DAC4B50E1A74}|Mencoba Hal Baru\\Mencoba Hal Baru.csproj|solutionrelative:mencoba hal baru\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 176,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Program.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Program.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Program.cs",
+              "RelativeToolTip": "Mencoba Hal Baru\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:44:49.229Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form1.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form1.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form1.cs",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:44:17.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form5.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form5.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form5.cs",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form5.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:31:18.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form5.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form5.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form5.cs [Design]",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:31:16.559Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form4.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form4.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form4.cs",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form4.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwHEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:55:20.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form2.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form2.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form2.cs",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:50:01.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form3.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form3.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form3.cs",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T14:30:00.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form1.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form1.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form1.cs [Design]",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:36:57.941Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form2.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form2.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form2.cs [Design]",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:49:56.357Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form4.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form4.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form4.cs [Design]",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:54:48.894Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form3.cs",
+              "RelativeDocumentMoniker": "Mencoba Hal Baru\\Form3.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\Mencoba Hal Baru\\Mencoba Hal Baru\\Form3.cs [Design]",
+              "RelativeToolTip": "Mencoba Hal Baru\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T14:29:56.594Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
